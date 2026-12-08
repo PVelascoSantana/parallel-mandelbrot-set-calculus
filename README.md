@@ -2,6 +2,8 @@
 
 Generates Mandelbrot set images in PGM format. The goal is to compare sequential and parallel implementations using MPI.
 
+![C](https://img.shields.io/badge/C-language-A8B9CC) ![MPI](https://img.shields.io/badge/MPI-parallel_computing-00599C) ![Makefile](https://img.shields.io/badge/Makefile-build_system-6D8086)
+
 ## Overview
 
 This is a project meant to learn the basic features of MPI (Message Passing Interface).
