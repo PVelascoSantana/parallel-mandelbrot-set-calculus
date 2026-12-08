@@ -68,8 +68,8 @@ make
 The makefile is configured to do a bunch of things:
 
 ```bash
-make compile_sec #Compile only sequential implementation
-make compile_parallel #Compile only parallel implementation
+make compile_seq #Compile only sequential implementation
+make compile_mpi #Compile only parallel implementation
 make try_seq #Compile + test sequential implementation (5000 iterations)
 make try_parallel #Compile + test parallel implementation (5000 iterations, 8 processes)
 make benchmark #Try and compare different iterations and processes in each implementation
