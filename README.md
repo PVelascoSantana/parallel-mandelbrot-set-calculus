@@ -4,6 +4,8 @@ Generates Mandelbrot set images in PGM format. The goal is to compare sequential
 
 ![C](https://img.shields.io/badge/C-language-A8B9CC) ![MPI](https://img.shields.io/badge/MPI-parallel_computing-00599C) ![Makefile](https://img.shields.io/badge/Makefile-build_system-6D8086)
 
+![Mandelbrot example](edited_result.png)
+
 ## Overview
 
 This is a project meant to learn the basic features of MPI (Message Passing Interface).
@@ -23,12 +25,6 @@ If the sequence remains bounded, the point is considered part of the set. Since 
 Each point of the complex plane is mapped to a pixel in the output image. The final grayscale value depends on how quickly the sequence diverges, allowing the fractal structure to be visualized.
 
 The project also explores the computational cost of generating the Mandelbrot set and compares different execution strategies, including parallel implementations.
-
-## Technologies used
-
-- C
-- MPI
-- Make
 
 ## How it works
 
@@ -55,7 +51,7 @@ The allocation works as follows: given a process `p`, the rows assigned to it ar
 8. It collects the local data.
 9. Finally, the global image gets reconstructed, using the same concept as in step 2.
 
-## Installation
+## Quick start
 
 To download and compile the project:
 
@@ -79,15 +75,7 @@ make clean_bin
 make clean_img
 ```
 
-## Examples
-
-### Output
-
-This is an example of an output of the program. The image contrast has been edited for better viewing.
-
-![Mandelbrot example](edited_result.png)
-
-### Performance results
+## Testing and benchmark
 
 These results were obtained from an Intel i7-1355U processor.
 
