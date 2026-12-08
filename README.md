@@ -60,7 +60,7 @@ The allocation works as follows: given a process `p`, the rows assigned to it ar
 To download and compile the project:
 
 ```bash
-git clone https://github.com/LeviDooku/parallel-mandelbrot-set-calculus.git
+git clone https://github.com/PVelascoSantana/parallel-mandelbrot-set-calculus.git
 cd parallel-mandelbrot-set-calculus
 make 
 ```
